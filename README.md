@@ -1,3 +1,5 @@
+
+
 # Discord Bot template 🤖
 
 Made with Typescript and Discord.js v14
@@ -16,3 +18,5 @@ npm i
 npm run build
 npm run start
 ```
+
+For development, you can also run `npm run dev`.
